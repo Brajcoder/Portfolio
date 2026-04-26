@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepak | Frontend Engineer & Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+
+  <!-- Animated Grid Background -->
+  <div class="bg-grid"></div>
+
+  <!-- Premium Glassmorphism Navbar -->
+  <header class="glass-nav">
+    <div class="logo">deepak<span class="highlight">.</span></div>
+    <nav>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="btn-primary">Hire Me</a>
+    </nav>
+  </header>
+
+  <!-- Bento Box / Structured Desk Layout -->
+  <main class="bento-container">
+
+    <!-- Hero / Title Section -->
+    <div class="bento-header reveal">
+      <h1>Deepak</h1>
+      <p class="subtitle">CSE (AI & ML) Student <span class="cross">x</span> Graphic Designer</p>
+    </div>
+
+    <!-- ID Card (Profile) - 3D Tilt -->
+    <div class="widget id-card reveal tilt-element" style="--rotation: -3deg;">
+      <div class="lanyard"></div>
+      <div class="card-body">
+        <h2 class="cn-name">Deepak</h2>
+        <p class="tagline">B.Tech CSE (AI & ML) @ GLA University</p>
+        <div class="photo profile-glow">
+          <img src="linkedin_pic.jpg" alt="Deepak">
+        </div>
+        <div class="badges">
+          <span class="badge pill-badge">Graphic Design</span>
+          <span class="badge pill-badge">Python Dev</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vision Note (About) -->
+    <div class="widget ripped-paper vision-note reveal hover-lift" style="--rotation: 2deg;" id="about">
+      <div class="tape top-tape"></div>
+      <h3>My Objective</h3>
+      <div class="vision-text">
+        <p>I am a <span class="highlight-text">B.Tech CSE (AI & ML) student</span> with a strong foundation in graphic design and
+          problem-solving.</p>
+        <p>My goal is to secure an internship where I can learn rapidly and contribute to <span
+            class="highlight-text">creative technical projects</span>, combining my visual skills with technology.</p>
+      </div>
+      <div class="signature">- Deepak</div>
+    </div>
+
+    <!-- Terminal (Skills) -->
+    <div class="widget terminal reveal hover-lift" style="--rotation: -1deg;" id="skills">
+      <div class="terminal-header">
+        <div class="mac-btns">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <span class="title">deepak@portfolio ~ zsh</span>
+        <button class="copy-btn" id="copy-json" title="Copy to clipboard"><i class="fa-regular fa-copy"></i></button>
+      </div>
+      <div class="terminal-body glass-panel">
+        <p class="typing-cmd"><span class="prompt">❯</span> <span class="cmd-text">cat profile.json</span></p>
+        <pre class="json-output fade-in-delay" id="profile-json">
+{
+  <span class="key">"name"</span>: <span class="val">"Deepak"</span>,
+  <span class="key">"role"</span>: <span class="val">"CSE (AI & ML) Student & Designer"</span>,
+  <span class="key">"skills"</span>: {
+    <span class="key">"known"</span>: [<span class="val">"Python (Basics)"</span>, <span class="val">"Canva"</span>, <span class="val">"Adobe Basics"</span>],
+    <span class="key">"learning"</span>: [<span class="val">"HTML"</span>, <span class="val">"CSS"</span>, <span class="val">"JavaScript"</span>]
+  }
+}</pre>
+        <p class="fade-in-delay"><span class="prompt blinking-cursor">❯</span> _</p>
+      </div>
+    </div>
+
+    <!-- Academics -->
+    <div class="widget transcript reveal hover-lift" style="--rotation: 3deg;">
+      <div class="transcript-header">
+        <h3>ACADEMIC RECORD</h3>
+        <p>GLA UNIVERSITY</p>
+      </div>
+      <div class="transcript-body">
+        <div class="row"><span>Degree:</span> <strong>B.Tech CSE</strong></div>
+        <div class="row"><span>Semester 1 CPI:</span> <strong>8.1 / 10</strong></div>
+        <hr>
+        <div class="row"><span>Class 12th:</span> <strong>78.4%</strong></div>
+        <div class="row"><span>Class 10th:</span> <strong>89.16%</strong></div>
+      </div>
+    </div>
+
+    <!-- Club Pass -->
+    <div class="widget ticket reveal hover-lift" style="--rotation: -2deg;">
+      <div class="ticket-left">
+        <i class="fa-solid fa-crown"></i>
+      </div>
+      <div class="ticket-center">
+        <h2>LEADERSHIP & CLUBS</h2>
+        <span class="est">Graphic Designer</span>
+        <div class="ticket-info">
+          <div>
+            <p>Club</p>
+            <h4>Cyberonites</h4>
+          </div>
+          <div>
+            <p>Society</p>
+            <h4>DATUM</h4>
+          </div>
+          <div>
+            <p>Role</p>
+            <h4>Designer</h4>
+          </div>
+        </div>
+      </div>
+      <div class="ticket-right">
+        <div class="barcode">|| | ||| | || | | ||||</div>
+      </div>
+    </div>
+
+    <!-- Projects Portfolio -->
+    <div class="widget projects-folder reveal" style="--rotation: 1deg;" id="projects">
+      <div class="folder-header">
+        <i class="fa-solid fa-folder-open"></i>
+        <h3>Featured Work</h3>
+      </div>
+      <div class="project-grid">
+        <a href="#" class="project-card">
+          <div class="proj-badge code">Learning</div>
+          <h4>Personal Portfolio</h4>
+          <p>A responsive web portfolio built using HTML and CSS to document my coding and design journey.</p>
+          <div class="card-footer"><i class="fa-solid fa-arrow-right"></i></div>
+        </a>
+        <a href="#" class="project-card">
+          <div class="proj-badge design">Design</div>
+          <h4>Club Creatives</h4>
+          <p>Designed official posters, banners, and digital promotional materials using Canva for university tech
+            events.</p>
+          <div class="card-footer"><i class="fa-solid fa-arrow-right"></i></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Sticky Note (Strengths) -->
+    <div class="widget sticky-note reveal tilt-element" style="--rotation: 4deg;">
+      <p>My Superpowers:</p>
+      <ul>
+        <li>Lightning Fast Learner 🚀</li>
+        <li>Analytical Thinker 🧠</li>
+        <li>Pixel-Perfect Eye 🎨</li>
+      </ul>
+      <div class="pin"></div>
+      <div class="curl"></div>
+    </div>
+
+    <!-- Design Toolkit -->
+    <div class="widget tool-kit reveal hover-lift" style="--rotation: -1deg;">
+      <h3><i class="fa-solid fa-palette"></i> Design & Tech Stack</h3>
+      <div class="tools-grid">
+        <div class="tool"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg"
+            alt="Canva"><span>Canva</span></div>
+        <div class="tool"><img
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+            alt="Python"><span>Python</span></div>
+        <div class="tool"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg"
+            alt="NumPy"><span>NumPy</span></div>
+        <div class="tool">
+          <div class="mini-icons">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+              alt="JS">
+          </div>
+          <span>Web</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Location & Details -->
+    <div class="widget mini-profile reveal hover-lift" style="--rotation: 2deg;">
+      <div class="detail-item">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <h4>Location</h4>
+          <p>Mathura, UP</p>
+        </div>
+      </div>
+      <div class="detail-item">
+        <i class="fa-solid fa-language"></i>
+        <div>
+          <h4>Languages</h4>
+          <p>English, Hindi</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact CTA (Premium Gradient) -->
+    <div class="widget contact-card reveal" style="--rotation: 0deg;" id="contact">
+      <div class="contact-content">
+        <h2>Ready to build something amazing?</h2>
+        <p>I'm actively seeking internship opportunities to tackle hard problems and build beautiful products at scale.
+        </p>
+        <div class="social-links">
+          <a href="https://github.com/Brajcoder" class="social-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/deepak-962a022a1/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BcOiaKteqTSWPm2KTbO85eQ%3D%3D"
+            class="social-btn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a href="mailto:deepak.gla_cs25@gla.ac.in" class="social-btn primary"><i class="fa-solid fa-envelope"></i>
+            Get in Touch</a>
+        </div>
+      </div>
+      <div class="glow-bg"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
