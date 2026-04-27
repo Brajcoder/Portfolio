@@ -101,6 +101,43 @@ document.querySelectorAll('.glass-nav a[href^="#"]').forEach(anchor => {
   });
 });
 
+// --- Magnetic Buttons ---
+const magneticElements = document.querySelectorAll('.btn-primary, .social-btn, .project-card, .tool');
+if (window.matchMedia("(hover: hover)").matches) {
+  magneticElements.forEach(elem => {
+    // Add transition for smooth return
+    elem.style.transition = 'transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease';
+    
+    elem.addEventListener('mousemove', (e) => {
+      // Remove transition during hover for instant follow
+      elem.style.transition = 'none';
+      const rect = elem.getBoundingClientRect();
+      const x = e.clientX - rect.left - rect.width / 2;
+      const y = e.clientY - rect.top - rect.height / 2;
+      
+      // Calculate intensity based on class
+      let intensity = elem.classList.contains('project-card') ? 0.05 : 0.2;
+      elem.style.transform = `translate(${x * intensity}px, ${y * intensity}px)`;
+    });
+    
+    elem.addEventListener('mouseleave', () => {
+      // Restore transition for smooth return
+      elem.style.transition = 'transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease';
+      elem.style.transform = 'translate(0px, 0px)';
+    });
+  });
+}
+
+// --- Parallax Background ---
+const gridBg = document.querySelector('.bg-grid');
+if (window.matchMedia("(hover: hover)").matches && gridBg) {
+  window.addEventListener('mousemove', (e) => {
+    const x = e.clientX / window.innerWidth - 0.5;
+    const y = e.clientY / window.innerHeight - 0.5;
+    gridBg.style.transform = `translate(${x * -30}px, ${y * -30}px)`;
+  });
+}
+
 // --- Copy to Clipboard (Terminal) ---
 const copyBtn = document.getElementById('copy-json');
 const profileJson = document.getElementById('profile-json');
